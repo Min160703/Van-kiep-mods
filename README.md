@@ -1,0 +1,40 @@
+# Vạn Kiếp Mods
+
+Mod cho game Vạn Kiếp Tu Tiên. Link không đổi, luôn là bản mới nhất.
+
+**Cách cài:** chép link, vào game chọn Cấu hình → Mods → Cài mod, dán link, bật mod rồi tải lại game. Có bản mới thì cài đè, không cần gỡ. Nên sao lưu save trước khi cập nhật.
+
+## Thượng Cổ Huyết Mạch (1.1.1)
+Thức tỉnh một trong năm huyết mạch, đổi hình nhân vật, nhận pháp khí và công pháp mạnh lên theo tu vi.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/thuong_co_huyet_mach.zip
+```
+
+## Thiên Cơ Thương Hội (1.2.0)
+Tên cũ: Vạn Vật Các. Mua bán vật phẩm.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/van_vat_cac.zip
+```
+
+## Quản Lý Gia Tộc (3.2.0)
+Quản lý gia tộc, thu mua vật phẩm, gia chủ mở tiệm ở thành trấn, ứng cứu người thân, đại hội và nhiệm vụ gia tộc.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/quan_ly_gia_toc.zip
+```
+
+## Quản Lý Tông Vụ (4.1.0)
+Quản lý tông môn và kho chung.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/kho_chung.zip
+```
+
+## Chống Tự Tắt Mod (1.0.0)
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/chong_tat_mod.zip
+```
+
+## Vạn Kiếp Gọn (1.0.1)
+Bong bóng nổi chỉnh nhanh: nhân vật, đột phá và đạo cơ, kinh mạch, linh căn và thể chất, nghề và bí phương, ngự linh, nhân mạch. Có hoàn tác.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/van_kiep_gon.zip
+```
