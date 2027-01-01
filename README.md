@@ -33,7 +33,7 @@ https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/kho_chung.zip
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/chong_tat_mod.zip
 ```
 
-## Thiên Đạo Là Ta (1.1.2)
+## Thiên Đạo Là Ta (1.1.4)
 Bong bóng nổi chỉnh nhanh: nhân vật, đột phá và đạo cơ, kinh mạch, linh căn và thể chất, nghề và bí phương, ngự linh, nhân mạch. Có hoàn tác.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/van_kiep_gon.zip
