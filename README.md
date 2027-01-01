@@ -38,3 +38,9 @@ Bong bóng nổi chỉnh nhanh: nhân vật, đột phá và đạo cơ, kinh m�
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/van_kiep_gon.zip
 ```
+
+## Thư Cố Nhân (1.0.0)
+Người thân, đạo lữ, bằng hữu và kẻ thù gửi thư theo những gì đã xảy ra. Chỉ đọc.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/thu_co_nhan.zip
+```
