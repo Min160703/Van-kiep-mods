@@ -33,19 +33,19 @@ https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/kho_chung.zip
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/chong_tat_mod.zip
 ```
 
-## Thiên Đạo Là Ta (1.1.7)
+## Thiên Đạo Là Ta (1.1.8)
 Bong bóng nổi chỉnh nhanh: nhân vật, đột phá và đạo cơ, kinh mạch, bản mệnh, linh căn và thể chất, nghề và bí phương, ngự linh, nhân mạch. Có hoàn tác.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/van_kiep_gon.zip
 ```
 
-## Thư Cố Nhân (1.2.0)
+## Thư Cố Nhân (1.2.1)
 Người thân, đạo lữ, bằng hữu và kẻ thù viết thư dài vào dịp lớn: sắp hết thọ, qua đời, đột phá từ Kết Đan, xa cách 200 năm, hoặc khi bạn đột phá từ Kết Đan hay nổi danh. Chỉ đọc.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/thu_co_nhan.zip
 ```
 
-## Khí Linh (1.0.0)
+## Khí Linh (1.0.1)
 Bản mệnh pháp bảo, hoặc pháp khí từ phẩm 3 đặt trong kinh mạch đủ 20 năm, sinh khí linh: tiểu linh chibi có tên, 8 tính cách, biết nói chuyện và sáng dần theo năm bên chủ. Không đổi chỉ số.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/khi_linh.zip
