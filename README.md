@@ -44,3 +44,9 @@ Người thân, đạo lữ, bằng hữu và kẻ thù gửi thư theo những 
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/thu_co_nhan.zip
 ```
+
+## Thiên Địa Dị Tượng (1.0.0)
+Đột phá đại cảnh giới từ Trúc Cơ trở lên với linh căn hiếm (Thiên, Biến dị, Ngũ hành) hoặc đột phá hoàn mỹ thì trời sinh dị tượng theo hệ linh căn. Không đổi chỉ số.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/thien_dia_di_tuong.zip
+```
