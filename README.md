@@ -16,8 +16,8 @@ Tên cũ: Vạn Vật Các. Mua bán vật phẩm.
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/van_vat_cac.zip
 ```
 
-## Quản Lý Gia Tộc (3.2.0)
-Quản lý gia tộc, thu mua vật phẩm, gia chủ mở tiệm ở thành trấn, ứng cứu người thân, đại hội và nhiệm vụ gia tộc.
+## Quản Lý Gia Tộc (3.3.0)
+Quản lý gia tộc, thu mua vật phẩm, gia chủ mở tiệm ở thành trấn, hôn sự của hậu bối do gia chủ quyết, ứng cứu người thân, đại hội và nhiệm vụ gia tộc.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/quan_ly_gia_toc.zip
 ```
