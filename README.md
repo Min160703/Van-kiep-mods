@@ -50,3 +50,9 @@ Bản mệnh pháp bảo, hoặc pháp khí từ phẩm 3 đặt trong kinh mạ
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/khi_linh.zip
 ```
+
+## Giang Hồ Nhân Quả (1.0.0)
+Thêm 30 chuyện đời thường, võ hiệp, tiên hiệp và hài nhảm với 83 đoạn hậu truyện: lựa chọn hôm nay, nhiều năm sau quả mới tới.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/giang_ho_nhan_qua.zip
+```
