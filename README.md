@@ -75,13 +75,13 @@ https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/tuc_duyen.zip
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/am_sai.zip
 ```
 
-## Minh Hôn (1.2.0)
+## Minh Hôn (1.2.1)
 Nhặt một dải lụa đỏ, thành thân với người đã chết ba trăm năm, rồi đi đòi từng món nợ máu bằng giao chiến thật. Bản chữ, không cộng chỉ số.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/minh_hon.zip
 ```
 
-## Thiên Mệnh Đồ Đệ (1.2.0)
+## Thiên Mệnh Đồ Đệ (1.2.1)
 Thu những đứa trẻ mang mệnh nhân vật chính: bị từ hôn, phế linh căn, cô nhi diệt môn, kẻ trọng sinh, lão gia trong nhẫn, thiên sinh ma thể. Làm sư phụ đứng sau qua nhiều năm, cách dạy quyết định đời chúng. Bản chữ, không cộng chỉ số.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/thien_menh_do_de.zip
