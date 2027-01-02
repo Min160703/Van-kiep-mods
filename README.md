@@ -63,25 +63,25 @@ Vào thành hoặc kinh đô, nhậm chức Quan Xử Án: 10 vụ án tra bằn
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/cong_duong.zip
 ```
 
-## Túc Duyên Chuyển Thế (1.1.0)
+## Túc Duyên Chuyển Thế (1.2.0)
 Đạo lữ, sư phụ, đồ đệ, tri kỷ và kẻ thù của kiếp trước đầu thai trở lại. Gặp lại, nhớ dần qua từng mảnh ký ức, rồi chọn nối duyên, trả nợ hay buông. Không cộng chỉ số, không cho đồ.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/tuc_duyen.zip
 ```
 
-## Âm Sai (1.1.0)
+## Âm Sai (1.2.0)
 Âm ti ép bạn làm quỷ sai người sống. Thỉnh thoảng có một đêm đi câu hồn: mỗi vong một chuyện, bắt, hoãn hay thả đều ghi vào sổ, có chuyện nhiều năm sau quả mới tới. Bản chữ, không cộng chỉ số.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/am_sai.zip
 ```
 
-## Minh Hôn (1.2.1)
+## Minh Hôn (1.2.2)
 Nhặt một dải lụa đỏ, thành thân với người đã chết ba trăm năm, rồi đi đòi từng món nợ máu bằng giao chiến thật. Bản chữ, không cộng chỉ số.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/minh_hon.zip
 ```
 
-## Thiên Mệnh Đồ Đệ (1.2.1)
+## Thiên Mệnh Đồ Đệ (1.2.2)
 Thu những đứa trẻ mang mệnh nhân vật chính: bị từ hôn, phế linh căn, cô nhi diệt môn, kẻ trọng sinh, lão gia trong nhẫn, thiên sinh ma thể. Làm sư phụ đứng sau qua nhiều năm, cách dạy quyết định đời chúng. Bản chữ, không cộng chỉ số.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/thien_menh_do_de.zip
