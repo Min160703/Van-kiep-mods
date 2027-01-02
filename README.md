@@ -39,7 +39,7 @@ Bong bóng nổi chỉnh nhanh: nhân vật, đột phá và đạo cơ, kinh m�
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/van_kiep_gon.zip
 ```
 
-## Thư Cố Nhân (1.1.0)
+## Thư Cố Nhân (1.2.0)
 Người thân, đạo lữ, bằng hữu và kẻ thù viết thư dài vào dịp lớn: sắp hết thọ, qua đời, đột phá từ Kết Đan, xa cách 200 năm, hoặc khi bạn đột phá từ Kết Đan hay nổi danh. Chỉ đọc.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/thu_co_nhan.zip
