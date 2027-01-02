@@ -44,3 +44,9 @@ Người thân, đạo lữ, bằng hữu và kẻ thù gửi thư theo những 
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/thu_co_nhan.zip
 ```
+
+## Khí Linh (1.0.0)
+Bản mệnh pháp bảo, hoặc pháp khí từ phẩm 3 đặt trong kinh mạch đủ 20 năm, sinh khí linh: tiểu linh chibi có tên, 8 tính cách, biết nói chuyện và sáng dần theo năm bên chủ. Không đổi chỉ số.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/khi_linh.zip
+```
