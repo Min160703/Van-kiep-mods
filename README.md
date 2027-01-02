@@ -68,3 +68,9 @@ https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/cong_duong.zip
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/tuc_duyen.zip
 ```
+
+## Âm Sai (1.0.0)
+Âm ti ép bạn làm quỷ sai người sống. Thỉnh thoảng có một đêm đi câu hồn: mỗi vong một chuyện, bắt, hoãn hay thả đều ghi vào sổ, có chuyện nhiều năm sau quả mới tới. Bản chữ, không cộng chỉ số.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/am_sai.zip
+```
