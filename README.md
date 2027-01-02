@@ -56,3 +56,9 @@ Thêm 30 chuyện đời thường, võ hiệp, tiên hiệp và hài nhảm v�
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/giang_ho_nhan_qua.zip
 ```
+
+## Công Đường Tiên Đạo (1.0.0)
+Vào thành hoặc kinh đô, nhậm chức Quan Xử Án: 10 vụ án tra bằng mini game Điều tra của game, tuyên án, phạm nhân có khi chịu trói có khi chống cự. Mỗi lúc chỉ làm quan một nơi.
+```
+https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/cong_duong.zip
+```
