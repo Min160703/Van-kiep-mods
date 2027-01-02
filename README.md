@@ -75,7 +75,7 @@ https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/tuc_duyen.zip
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/am_sai.zip
 ```
 
-## Minh Hôn (1.0.0)
+## Minh Hôn (1.1.0)
 Nhặt một dải lụa đỏ, thành thân với người đã chết ba trăm năm, rồi đi đòi từng món nợ máu bằng giao chiến thật. Bản chữ, không cộng chỉ số.
 ```
 https://raw.githubusercontent.com/Min160703/Van-kiep-mods/main/minh_hon.zip
